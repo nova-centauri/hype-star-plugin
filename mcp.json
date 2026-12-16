@@ -3,7 +3,7 @@
   "mcpServers": {
     "hypestar": {
       "type": "streamable-http",
-      "url": "https://hypestar.org/mcp/v1"
+      "url": "https://hypestar.org/mcp/v2"
     }
   }
 }

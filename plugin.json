@@ -1,8 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "hype-star",
-  "version": "2.1.0",
-  "description": "Search Hype Star’s public index of AI tools, agent skills, startups, and software by what you need.",
+  "version": "3.0.0",
+  "description": "Find AI tools, skills, and startups on Hype Star. Confirm the details to submit an app you represent for editorial review.",
   "author": {
     "name": "Hype Star",
     "email": "hello@hypestar.org",
@@ -12,7 +12,8 @@
   "keywords": [
     "AI tools",
     "software discovery",
-    "agent skills"
+    "agent skills",
+    "app submission"
   ],
   "repository": "https://github.com/nova-centauri/hype-star-plugin",
   "license": "MIT"
