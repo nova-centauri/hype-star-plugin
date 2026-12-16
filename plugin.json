@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "hype-star",
+  "version": "2.1.0",
+  "description": "Search Hype Star’s public index of AI tools, agent skills, startups, and software by what you need.",
+  "author": {
+    "name": "Hype Star",
+    "email": "hello@hypestar.org",
+    "url": "https://hypestar.org"
+  },
+  "homepage": "https://hypestar.org/connect",
+  "keywords": [
+    "AI tools",
+    "software discovery",
+    "agent skills"
+  ],
+  "repository": "https://github.com/nova-centauri/hype-star-plugin",
+  "license": "MIT"
+}

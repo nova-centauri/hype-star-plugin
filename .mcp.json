@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "hypestar": {
+      "type": "http",
+      "url": "https://hypestar.org/mcp/v1"
+    }
+  }
+}
