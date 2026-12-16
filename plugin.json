@@ -1,7 +1,8 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "hype-star",
-  "version": "3.0.0",
+  "version": "3.0.1",
+  "logo": "logo.svg",
   "description": "Find AI tools, skills, and startups on Hype Star. Confirm the details to submit an app you represent for editorial review.",
   "author": {
     "name": "Hype Star",
